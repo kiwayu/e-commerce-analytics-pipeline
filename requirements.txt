@@ -6,7 +6,7 @@
 # CORE ETL FRAMEWORK
 # =============================================================================
 # Apache Airflow with core dependencies
-apache-airflow==3.3.2
+apache-airflow==3.4.0
 apache-airflow-providers-standard==1.19.0
 apache-airflow-providers-common-sql==2.1.1
 apache-airflow-providers-smtp==3.0.4
