@@ -57,7 +57,7 @@ pyarrow==13.0.0
 
 # Data validation and schema
 pandera==0.17.2
-marshmallow==3.20.1
+marshmallow==3.26.2
 
 # =============================================================================
 # TESTING FRAMEWORK
