@@ -53,7 +53,7 @@ sqlalchemy-bigquery==1.8.0
 # Core data libraries
 pandas==2.0.3
 numpy==1.24.4
-pyarrow==13.0.0
+pyarrow==14.0.1
 
 # Data validation and schema
 pandera==0.17.2
